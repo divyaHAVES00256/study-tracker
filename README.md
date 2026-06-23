@@ -78,6 +78,14 @@ src/
 - Visit History to revisit completed sessions.
 - Check Analytics to stay motivated by your streak and subject consistency.
 
+## 🌐 Live Demo
+
+Explore the deployed project here:
+
+[Study Tracker Live Demo](https://study-tracker-gcg79jx25-divyahaves-projects.vercel.app)
+
 ---
 
 Made with love by Divya ˚ʚ♡ɞ˚
+
+
