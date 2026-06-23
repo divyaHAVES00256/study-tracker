@@ -6,7 +6,6 @@ A sleek and minimal study progress tracker built with React, TypeScript, Vite, a
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.x-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Open Source](https://img.shields.io/badge/Status-Open%20Source-FF6B6B?style=for-the-badge)
 
 ## ✨ What this project does
